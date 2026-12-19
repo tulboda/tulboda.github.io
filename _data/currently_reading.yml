@@ -1,6 +1,3 @@
-- author: J.K. Rowling
-  title: Harry Potter and the Philosopher's Stone
-  url: https://hardcover.app/books/harry-potter-and-the-philosophers-stone
 - author: Terry Pratchett
   title: The Truth
   url: https://hardcover.app/books/the-truth-1995
@@ -16,3 +13,6 @@
 - author: Robin Sloan
   title: Moonbound
   url: https://hardcover.app/books/moonbound-2024
+- author: J.K. Rowling
+  title: Harry Potter and the Philosopher's Stone
+  url: https://hardcover.app/books/harry-potter-and-the-philosophers-stone
